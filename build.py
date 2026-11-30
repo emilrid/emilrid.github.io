@@ -97,7 +97,7 @@ def md_to_html(md):
         if re.fullmatch(r"\x00BLOCK\d+\x00", b.strip()):
             out.append(blocks[int(re.fullmatch(r"\x00BLOCK(\d+)\x00", b.strip()).group(1))])
             continue
-        parts = re.split(r"(<figure>.*?</figure>)", b, flags=re.DOTALL)
+        parts = re.split(r"(<figure>.*?</figure>|<h[1-6]>.*?</h[1-6]>|<ul>.*?</ul>|<ol>.*?</ol>|<pre>.*?</pre>)", b, flags=re.DOTALL)
         parts = [p for p in parts if p.strip()]
         text_run = ""
         for part in parts:
