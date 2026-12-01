@@ -1,6 +1,6 @@
 # mlrd.se
 
-Personal site. Markdown files in `content/`, built by `build.py` into a `build/` directory.
+My personal site. Markdown files in `content/`, built by `build.py` into a `build/` directory.
 
 ## Commands
 
